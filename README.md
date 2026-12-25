@@ -2,7 +2,7 @@
 
 Which online services is a small store most at risk from, and where does it need a backup?
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.jpg)
 
 ## Problem
 An imaginary online clothing store depends on GitHub (code), Cloudflare (website), OpenAI (chatbot),
